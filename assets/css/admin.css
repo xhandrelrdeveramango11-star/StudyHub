@@ -1,0 +1,11 @@
+/* Administrator area: same design tokens, plainer and denser */
+.admin-area .sidebar { background: var(--sidebar); }
+.admin-area .nav-link.active { background: var(--accent); color: var(--accent-contrast); }
+.admin-area .container-wide .card { padding: .9rem 1rem; }
+.admin-area .table { font-size: .88rem; }
+.filter-bar { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.filter-bar input[type=text] { max-width: 320px; }
+.content-preview { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); padding: .6rem .75rem; margin: .4rem 0; white-space: pre-wrap; word-wrap: break-word; }
+.report-card { border-left: 4px solid var(--accent-2); }
+.warn-count { font-weight: 700; }
+.warn-count.hot { color: var(--danger); }

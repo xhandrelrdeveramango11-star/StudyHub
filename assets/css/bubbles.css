@@ -1,0 +1,23 @@
+/* Soft decorative bubbles behind the content. They never receive clicks and sit under everything.
+   Each bubble has a light layer (::before) and a dark layer (::after) that cross-fade when the theme changes. */
+.bubbles { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.bubbles span { position: absolute; border-radius: 50%; filter: blur(6px); opacity: .6; animation: bubble-drift 36s ease-in-out infinite alternate; }
+.bubbles span::before, .bubbles span::after { content: ""; position: absolute; inset: 0; border-radius: 50%; transition: opacity .6s ease; }
+.bubbles span:nth-child(1) { width: 320px; height: 320px; left: -90px; top: 12%; animation-duration: 40s; }
+.bubbles span:nth-child(2) { width: 200px; height: 200px; right: 6%; top: 8%; animation-duration: 32s; }
+.bubbles span:nth-child(3) { width: 260px; height: 260px; right: -70px; bottom: 10%; animation-duration: 44s; }
+.bubbles span:nth-child(4) { width: 140px; height: 140px; left: 22%; bottom: -40px; animation-duration: 30s; }
+.bubbles span:nth-child(5) { width: 100px; height: 100px; left: 48%; top: 38%; animation-duration: 38s; opacity: .4; }
+
+/* light layer: green and orange */
+.bubbles span::before { opacity: 1; }
+.bubbles span:nth-child(odd)::before  { background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.95), rgba(74,222,128,.50) 55%, rgba(34,197,94,.10) 100%); }
+.bubbles span:nth-child(even)::before { background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.95), rgba(251,146,60,.50) 55%, rgba(249,115,22,.10) 100%); }
+/* dark layer: glowing blue */
+.bubbles span::after { opacity: 0; background: radial-gradient(circle at 30% 30%, rgba(147,197,253,.55), rgba(37,99,235,.30) 55%, rgba(30,64,175,.05) 100%); box-shadow: 0 0 60px rgba(59,130,246,.35); }
+[data-theme="dark"] .bubbles span::before { opacity: 0; }
+[data-theme="dark"] .bubbles span::after { opacity: 1; }
+
+@keyframes bubble-drift { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(28px, -36px, 0); } }
+@media (max-width: 800px) { .bubbles span:nth-child(n+4) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .bubbles span { animation: none; } html { scroll-behavior: auto; } }
