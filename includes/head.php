@@ -10,7 +10,7 @@ $asset_v = '?v=' . ASSET_VERSION;
 <title><?= e($page_title ?? APP_NAME) ?> | <?= APP_NAME ?></title>
 <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
 <meta name="base-url" content="<?= e(BASE_URL) ?>">
-<link rel="icon" href="<?= e(url('assets/img/logo.svg')) ?>" type="image/svg+xml">
+<link rel="icon" href="<?= e(url('assets/img/logo.png')) ?>" type="image/svg+xml">
 <?php include __DIR__ . '/theme_head.php'; ?>
 <link rel="stylesheet" href="<?= e(url('assets/css/base.css') . $asset_v) ?>">
 <link rel="stylesheet" href="<?= e(url('assets/css/layout.css') . $asset_v) ?>">

@@ -4,7 +4,7 @@ if (current_user()) redirect(current_user()['role'] === 'admin' ? 'admin/dashboa
 
 $page_title = 'Log in';
 $page_scripts = [];
-$error = '';
+$error = ''; 
 $email = '';
 if (is_post()) {
     csrf_check();
@@ -15,7 +15,7 @@ if (is_post()) {
 include __DIR__ . '/includes/public_header.php';
 ?>
 <div class="card">
-    <div style="text-align:center"><img src="<?= e(url('assets/img/logo.svg')) ?>" alt="StudyHub" width="56" height="56"><h2>Log in to StudyHub</h2></div>
+    <div style="text-align:center"><img src="<?= e(url('assets/img/logo.png')) ?>" alt="StudyHub" width="56" height="56"><h2>Log in to StudyHub</h2></div>
     <?php if ($error): ?><div class="alert alert-error"><?= e($error) ?></div><?php endif; ?>
     <form method="post">
         <?= csrf_field() ?>
