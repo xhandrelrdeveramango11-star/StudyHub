@@ -20,7 +20,7 @@ $nav_items = [
 ?>
 <aside class="sidebar" id="sidebar" aria-label="Main navigation">
     <div class="sidebar-head">
-        <a class="brand" href="<?= e(url('student/home.php')) ?>"><img src="<?= e(url('assets/img/logo.svg')) ?>" alt="" width="28" height="28"><span class="nav-label">StudyHub</span></a>
+        <a class="brand" href="<?= e(url('student/home.php')) ?>"><img src="<?= e(url('assets/img/logo.png')) ?>" alt="" width="28" height="28"><span class="nav-label">StudyHub</span></a>
         <button type="button" class="icon-btn sidebar-toggle" id="sidebarToggle" aria-label="Minimize or expand sidebar" title="Minimize / expand"><?= icon('chevron') ?></button>
     </div>
     <nav class="nav">

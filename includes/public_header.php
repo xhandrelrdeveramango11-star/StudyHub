@@ -5,7 +5,7 @@ include __DIR__ . '/head.php';
 <body class="public">
 <?php include __DIR__ . '/bubbles.php'; ?>
 <header class="public-bar">
-    <a class="brand" href="<?= e(url('index.php')) ?>"><img src="<?= e(url('assets/img/logo.svg')) ?>" alt="" width="32" height="32"><span>StudyHub</span></a>
+    <a class="brand" href="<?= e(url('index.php')) ?>"><img src="<?= e(url('assets/img/logo.png')) ?>" alt="" width="32" height="32"><span>StudyHub</span></a>
     <nav class="public-nav">
         <a href="<?= e(url('rules.php')) ?>">Rules</a>
         <a href="<?= e(url('login.php')) ?>">Log in</a>
